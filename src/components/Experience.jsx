@@ -3,14 +3,14 @@ function Experience() {
     {
       title: "Data Analyst Intern",
       company: "FlexiDigit Technologies",
-      duration: "June 2026 - July 2026",
+      duration: "12/June/2026 - 12/July/2026",
       description:
         "Built interactive Power BI dashboards, analyzed fleet management data, created KPIs, and generated business insights using Excel, SQL, and Power BI."
     },
     {
       title: "Web Development Intern",
       company: "EK IT Solutions",
-      duration: "17/12/2025 - 30/12/2025",
+      duration: "17/December/2025 - 30/December/2025",
       description:
         "Built responsive web pages using HTML, CSS, and JavaScript while gaining hands-on experience in front-end web development."
     },

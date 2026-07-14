@@ -1,7 +1,9 @@
 import SectionTitle from "./SectionTitle";
+import bloodbank from "../assets/images/bloodbank.png";
 import fleetdashboard from "../assets/images/fleetdashboard.png";
 const projects = [
   {
+    image: bloodbank,
     title: "Blood Bank Management",
     description:
       "A responsive website that connects blood donors with recipients.",
